@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Global Trend | Where Creativity Meets Opportunity</title>
+
+  <style>
+    /* ==== Global Styles ==== */
+    :root {
+      --accent: #ff6b6b;
+      --accent-2: #4b6bfb;
+      --dark: #0f172a;
+      --light: #f8fafc;
+      --text: #334155;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Poppins", sans-serif;
+    }
+
+    body {
+      background: var(--light);
+      color: var(--text);
+      overflow-x: hidden;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    header {
+      background: rgba(255, 255, 255, 0.9);
+      backdrop-filter: blur(10px);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      box-shadow: 0 1px 4px rgba(0,0,0,0.05);
+    }
+
+    .nav-container {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 1rem 2rem;
+    }
+
+    .logo {
+      font-size: 1.5rem;
+      font-weight: 700;
+      color: var(--dark);
+    }
+
+    .logo span {
+      color: var(--accent);
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 1.5rem;
+    }
+
+    nav a {
+      font-size: 0.95rem;
+      font-weight: 500;
+      transition: color 0.3s ease;
+    }
+
+    nav a:hover {
+      color: var(--accent);
+    }
+
+    .cta-btn {
+      padding: 0.6rem 1.2rem;
+      background: linear-gradient(90deg, var(--accent), var(--accent-2));
+      color: white;
+      border-radius: 6px;
+      font-weight: 600;
+      border: none;
+      cursor: pointer;
+      transition: transform 0.2s ease;
+    }
+
+    .cta-btn:hover {
+      transform: translateY(-2px);
+    }
+
+    /* ==== Hero Section ==== */
+    .hero {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      align-items: center;
+      max-width: 1200px;
+      margin: 4rem auto;
+      padding: 0 2rem;
+      gap: 2rem;
+    }
+
+    .hero-text h1 {
+      font-size: 3rem;
+      font-weight: 800;
+      color: var(--dark);
+      line-height: 1.2;
+    }
+
+    .hero-text p {
+      margin: 1.5rem 0;
+      font-size: 1.1rem;
+      color: #475569;
+    }
+
+    .hero-buttons {
+      display: flex;
+      gap: 1rem;
+    }
+
+    .outline-btn {
+      padding: 0.6rem 1.2rem;
+      border: 2px solid var(--accent-2);
+      color: var(--accent-2);
+      border-radius: 6px;
+      font-weight: 600;
+      background: transparent;
+      cursor: pointer;
+      transition: all 0.3s ease;
+    }
+
+    .outline-btn:hover {
+      background: var(--accent-2);
+      color: white;
+    }
+
+    .hero-img {
+      text-align: center;
+    }
+
+    .hero-img img {
+      width: 100%;
+      max-width: 480px;
+      border-radius: 20px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    }
+
+    /* ==== Features ==== */
+    .features {
+      background: white;
+      padding: 4rem 2rem;
+    }
+
+    .features h2 {
+      text-align: center;
+      font-size: 2rem;
+      color: var(--dark);
+      margin-bottom: 2rem;
+    }
+
+    .feature-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 2rem;
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+
+    .feature {
+      text-align: center;
+      padding: 2rem 1rem;
+      border-radius: 12px;
+      background: var(--light);
+      transition: all 0.3s ease;
+      box-shadow: 0 0 0 rgba(0,0,0,0);
+    }
+
+    .feature:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+    }
+
+    .feature i {
+      font-size: 2rem;
+      color: var(--accent);
+    }
+
+    .feature h3 {
+      margin-top: 1rem;
+      color: var(--dark);
+    }
+
+    .feature p {
+      font-size: 0.9rem;
+      color: #64748b;
+      margin-top: 0.5rem;
+    }
+
+    /* ==== CTA Section ==== */
+    .cta-section {
+      background: linear-gradient(90deg, var(--accent), var(--accent-2));
+      color: white;
+      padding: 3rem 2rem;
+      text-align: center;
+    }
+
+    .cta-section h2 {
+      font-size: 2rem;
+      margin-bottom: 1rem;
+    }
+
+    .cta-section button {
+      background: white;
+      color: var(--accent);
+      font-weight: 700;
+      border: none;
+      border-radius: 6px;
+      padding: 0.8rem 1.5rem;
+      cursor: pointer;
+      transition: background 0.3s ease;
+    }
+
+    .cta-section button:hover {
+      background: #fff5f5;
+    }
+
+    /* ==== Footer ==== */
+    footer {
+      background: #0f172a;
+      color: #cbd5e1;
+      text-align: center;
+      padding: 1.5rem 0;
+      font-size: 0.9rem;
+    }
+
+    @media (max-width: 768px) {
+      .hero {
+        grid-template-columns: 1fr;
+        text-align: center;
+      }
+
+      nav ul {
+        display: none;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- ==== Header ==== -->
+  <header>
+    <div class="nav-container">
+      <div class="logo">Global<span>Trend</span></div>
+      <nav>
+        <ul>
+          <li><a href="#features">Features</a></li>
+          <li><a href="#how">How It Works</a></li>
+          <li><a href="#careers">Careers</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <button class="cta-btn">Get Started</button>
+    </div>
+  </header>
+
+  <!-- ==== Hero Section ==== -->
+  <section class="hero">
+    <div class="hero-text">
+      <h1>Turn Ideas Into <span style="color:var(--accent)">Trends</span></h1>
+      <p>Global Trend connects creators and opportunities — a place where bold design, innovation, and strategy come together.</p>
+      <div class="hero-buttons">
+        <button class="cta-btn">Explore Now</button>
+        <button class="outline-btn">Learn More</button>
+      </div>
+    </div>
+    <div class="hero-img">
+      <img src="https://via.placeholder.com/480x300.png?text=Your+Creative+Vision" alt="Creative showcase">
+    </div>
+  </section>
+
+  <!-- ==== Features ==== -->
+  <section id="features" class="features">
+    <h2>Why Choose Global Trend?</h2>
+    <div class="feature-grid">
+      <div class="feature">
+        <i>🌍</i>
+        <h3>Global Reach</h3>
+        <p>Empowering creators across continents to connect and grow.</p>
+      </div>
+      <div class="feature">
+        <i>📈</i>
+        <h3>Analytics</h3>
+        <p>Understand what’s trending with insights that matter.</p>
+      </div>
+      <div class="feature">
+        <i>💡</i>
+        <h3>Innovation</h3>
+        <p>Bring your boldest ideas to life through seamless collaboration.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==== CTA Section ==== -->
+  <section class="cta-section">
+    <h2>Ready to Create the Next Big Trend?</h2>
+    <p>Join thousands of creators already making waves worldwide.</p>
+    <button>Join Now</button>
+  </section>
+
+  <!-- ==== Footer ==== -->
+  <footer>
+    © 2025 Global Trend. All rights reserved. | Crafted with ❤️ by Arjun.
+  </footer>
+
+  <script>
+    // Optional JS - adds smooth scroll for better UX
+    document.querySelectorAll('a[href^=\"#\"]').forEach(anchor => {
+      anchor.addEventListener('click', function(e) {
+        e.preventDefault();
+        document.querySelector(this.getAttribute('href')).scrollIntoView({
+          behavior: 'smooth'
+        });
+      });
+    });
+  </script>
+</body>
+</html>
